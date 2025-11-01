@@ -3,44 +3,44 @@ import { Blog } from "@/types/blog";
 const blogData: Blog[] = [
   {
     id: 1,
-    title: "Best UI components for modern websites",
+    title: "Hoogbegaafd Potentieel Ontwikkelen: Onderwijsstrategieën",
     paragraph:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sit amet dictum neque, laoreet dolor.",
+      "Ontdek effectieve benaderingen voor het identificeren en ontwikkelen van uitzonderlijke intellectuele capaciteiten bij kinderen door middel van gespecialiseerde onderwijsprogramma's.",
     image: "/images/blog/blog-01.jpg",
     author: {
-      name: "Samuyl Joshi",
+      name: "Dr. Sarah Mitchell",
       image: "/images/blog/author-03.png",
-      designation: "Graphic Designer",
+      designation: "Onderwijsspecialist",
     },
-    tags: ["creative"],
+    tags: ["onderwijs", "hoogbegaafd"],
     publishDate: "2025",
   },
   {
     id: 2,
-    title: "9 simple ways to improve your design skills",
+    title: "Professionele Sportclubs Opbouwen: Een Complete Gids",
     paragraph:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sit amet dictum neque, laoreet dolor.",
+      "Leer hoe sportclubs professionele uitmuntendheid kunnen bereiken door strategische planning, organisatorische ontwikkeling en duurzame groei.",
     image: "/images/blog/blog-02.jpg",
     author: {
-      name: "Musharof Chy",
+      name: "Marcus Thompson",
       image: "/images/blog/author-02.png",
-      designation: "Content Writer",
+      designation: "Sportontwikkelingsconsulent",
     },
-    tags: ["computer"],
+    tags: ["sport", "professionaliteit"],
     publishDate: "2025",
   },
   {
     id: 3,
-    title: "Tips to quickly improve your coding speed.",
+    title: "De Toekomst van Intelligentiebeoordeling",
     paragraph:
-      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras sit amet dictum neque, laoreet dolor.",
+      "Het verkennen van innovatieve benaderingen voor cognitieve evaluatie en de ontwikkeling van uitgebreide intelligentietestmethodologieën.",
     image: "/images/blog/blog-03.jpg",
     author: {
-      name: "Lethium Deo",
+      name: "Dr. Elena Rodriguez",
       image: "/images/blog/author-03.png",
-      designation: "Graphic Designer",
+      designation: "Beoordelingsspecialist",
     },
-    tags: ["design"],
+    tags: ["beoordeling", "intelligentie"],
     publishDate: "2025",
   },
 ];
