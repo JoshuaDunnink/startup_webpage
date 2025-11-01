@@ -28,29 +28,26 @@ const AboutSectionTwo = () => {
             <div className="max-w-[470px]">
               <div className="mb-9">
                 <h3 className="mb-4 text-xl font-bold text-black dark:text-white sm:text-2xl lg:text-xl xl:text-2xl">
-                  Bug free code
+                  Onderwijs voor Hoogbegaafde Kinderen
                 </h3>
                 <p className="text-base font-medium leading-relaxed text-body-color sm:text-lg sm:leading-relaxed">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  Wij bieden gespecialiseerde onderwijsprogramma's die zijn afgestemd op de unieke behoeften van hoogbegaafde kinderen. Ons doel is om hun intellectuele potentieel te maximaliseren en hen voor te bereiden op een succesvolle toekomst.
                 </p>
               </div>
               <div className="mb-9">
                 <h3 className="mb-4 text-xl font-bold text-black dark:text-white sm:text-2xl lg:text-xl xl:text-2xl">
-                  Premier support
+                  Sportclub Ontwikkeling
                 </h3>
                 <p className="text-base font-medium leading-relaxed text-body-color sm:text-lg sm:leading-relaxed">
-                  Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
-                  do eiusmod tempor incididunt.
+                  Wij helpen sportclubs om professioneel te groeien en hun impact op kinderen te vergroten. Van strategische planning tot organisatorische ontwikkeling, wij bieden de expertise die nodig is voor duurzame succes.
                 </p>
               </div>
               <div className="mb-1">
                 <h3 className="mb-4 text-xl font-bold text-black dark:text-white sm:text-2xl lg:text-xl xl:text-2xl">
-                  Next.js
+                  Intelligente Beoordeling
                 </h3>
                 <p className="text-base font-medium leading-relaxed text-body-color sm:text-lg sm:leading-relaxed">
-                  Lorem ipsum dolor sit amet, sed do eiusmod tempor incididunt
-                  consectetur adipiscing elit setim.
+                  Met onze geavanceerde intelligentiebeoordelingstesten kunnen we cognitieve capaciteiten nauwkeurig meten en ontwikkelen. Dit helpt ons om gepersonaliseerde ontwikkelingsplannen te creëren voor elk kind.
                 </p>
               </div>
             </div>
